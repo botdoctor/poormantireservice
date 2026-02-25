@@ -1,0 +1,90 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="footer">
+  <div class="stripe-divider"></div>
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="footer-name">Poor Man Mobile Tire</span>
+      <span class="footer-tagline">Serving the Twin Cities metro area</span>
+    </div>
+    <div class="footer-right">
+      <a href="tel:+16514439918" class="footer-phone">(651) 443-9918</a>
+      <p class="footer-copy">&copy; {year} Poor Man Mobile Tire. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background: var(--color-dark-2);
+  }
+
+  .footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 0;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .footer-name {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    color: var(--color-white);
+    letter-spacing: 0.05em;
+  }
+
+  .footer-tagline {
+    font-size: 0.8rem;
+    color: var(--color-concrete);
+  }
+
+  .footer-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.3rem;
+  }
+
+  .footer-phone {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--color-orange);
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+
+  .footer-phone:hover {
+    color: var(--color-orange-bright);
+  }
+
+  .footer-copy {
+    font-size: 0.75rem;
+    color: var(--color-steel);
+  }
+
+  @media (max-width: 768px) {
+    .footer-inner {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .footer-right {
+      align-items: center;
+    }
+  }
+</style>

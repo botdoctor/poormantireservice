@@ -1,0 +1,158 @@
+---
+---
+
+<section id="about" class="section about-section">
+  <div class="stripe-divider"></div>
+  <div class="container about-inner">
+    <div class="about-text-col">
+      <p class="section-label">About Us</p>
+      <h2 class="section-title">Personal Service,<br/>Competitive Prices</h2>
+      <p class="about-body">
+        <strong>Poor Man Mobile Tire</strong> brings full-service tire care
+        directly to your location. Whether you're at home, the office, or
+        stranded on the roadside — our ASE certified technicians come to you
+        with everything needed to get you rolling again.
+      </p>
+      <p class="about-body">
+        No more waiting rooms. No more scheduling around shop hours. We
+        handle tire sales, installation, repair, and balancing — all on-site
+        with professional-grade equipment and competitive pricing.
+      </p>
+    </div>
+
+    <div class="about-badges">
+      <div class="badge">
+        <div class="badge-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div class="badge-info">
+          <strong>ASE Certified</strong>
+          <span>Professional, qualified technicians</span>
+        </div>
+      </div>
+
+      <div class="badge">
+        <div class="badge-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2" ry="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+        <div class="badge-info">
+          <strong>We Come to You</strong>
+          <span>Home, office, or roadside</span>
+        </div>
+      </div>
+
+      <div class="badge">
+        <div class="badge-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div class="badge-info">
+          <strong>Twin Cities Metro</strong>
+          <span>Minneapolis, Brooklyn Park, St. Paul, Wayzata, Maple Grove &amp; more</span>
+        </div>
+      </div>
+
+      <div class="badge">
+        <div class="badge-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <div class="badge-info">
+          <strong>Competitive Pricing</strong>
+          <span>Quality service that doesn't break the bank</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .about-section {
+    background: var(--color-dark);
+    padding-top: 0;
+  }
+
+  .about-section .container {
+    padding-top: 5rem;
+  }
+
+  .about-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .about-body {
+    font-size: 1.05rem;
+    color: var(--color-concrete);
+    line-height: 1.75;
+    margin-bottom: 1rem;
+  }
+
+  .about-body strong {
+    color: var(--color-white);
+  }
+
+  .about-badges {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .badge {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    background: var(--color-dark-3);
+    border: 1px solid var(--color-steel);
+    border-radius: var(--radius);
+    padding: 1.25rem 1.5rem;
+    transition: border-color 0.2s;
+  }
+
+  .badge:hover {
+    border-color: var(--color-orange);
+  }
+
+  .badge-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: var(--radius);
+    background: var(--color-orange-glow);
+    color: var(--color-orange);
+  }
+
+  .badge-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .badge-info strong {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--color-white);
+  }
+
+  .badge-info span {
+    font-size: 0.9rem;
+    color: var(--color-concrete);
+  }
+
+  @media (max-width: 768px) {
+    .about-inner {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+
+    .about-section .container {
+      padding-top: 3.5rem;
+    }
+  }
+</style>

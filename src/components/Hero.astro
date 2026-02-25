@@ -1,0 +1,253 @@
+---
+---
+
+<section class="hero">
+  <!-- Van image placeholder — replace src with actual van photo -->
+  <div class="hero-image">
+    <div class="hero-image-placeholder">
+      <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.3">
+        <rect x="1" y="3" width="15" height="13" rx="2" ry="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>
+      </svg>
+      <span class="placeholder-text">Van Photo Goes Here</span>
+      <span class="placeholder-sub">Replace with your van image (recommended: 1920×900px)</span>
+    </div>
+    <!-- When you have the van photo, uncomment below and delete the placeholder div above:
+    <img src="/van.jpg" alt="Poor Man Mobile Tire service van" class="hero-van-img" />
+    -->
+    <div class="hero-fade"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="container">
+      <p class="hero-label">Minneapolis Mobile Tire Repair</p>
+      <h1 class="hero-title">
+        <span class="title-line-1">We Come</span>
+        <span class="title-line-2">To <em>You</em></span>
+      </h1>
+      <p class="hero-sub">
+        Full service, ASE certified mobile tire shop. New &amp; used tires, installation,
+        repair &amp; balancing — at your home, office, or roadside.
+      </p>
+
+      <div class="hero-phone-block">
+        <a href="tel:+16514439918" class="hero-phone">
+          <span class="phone-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.11 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </span>
+          <span class="phone-digits">(651) 443-9918</span>
+        </a>
+        <span class="phone-caption">Tap to call &middot; Open 7 days</span>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#quote" class="btn btn-orange">Get a Free Quote</a>
+        <a href="#services" class="btn btn-outline">Our Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    min-height: 85vh;
+    display: flex;
+    align-items: flex-end;
+    background: var(--color-dark);
+    overflow: hidden;
+  }
+
+  /* ===== Van image area ===== */
+  .hero-image {
+    position: absolute;
+    inset: 0;
+  }
+
+  .hero-image-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    background:
+      radial-gradient(ellipse at 50% 40%, var(--color-dark-3) 0%, var(--color-dark) 70%);
+    color: var(--color-concrete);
+    border: 2px dashed var(--color-steel);
+    border-radius: 0;
+  }
+
+  .placeholder-text {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+
+  .placeholder-sub {
+    font-size: 0.8rem;
+    opacity: 0.5;
+  }
+
+  .hero-van-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+  }
+
+  .hero-fade {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 70%;
+    background: linear-gradient(
+      to top,
+      var(--color-dark) 0%,
+      rgba(17, 17, 17, 0.95) 25%,
+      rgba(17, 17, 17, 0.6) 55%,
+      transparent 100%
+    );
+    pointer-events: none;
+  }
+
+  /* ===== Content overlay ===== */
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding-bottom: 4rem;
+    padding-top: 12rem;
+  }
+
+  .hero-label {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: var(--color-orange);
+    margin-bottom: 1rem;
+  }
+
+  .hero-title {
+    font-size: clamp(3.5rem, 10vw, 7rem);
+    line-height: 0.9;
+    margin-bottom: 1.5rem;
+    color: var(--color-white);
+  }
+
+  .title-line-1 {
+    display: block;
+  }
+
+  .title-line-2 {
+    display: block;
+  }
+
+  .title-line-2 em {
+    font-style: normal;
+    color: var(--color-orange);
+  }
+
+  .hero-sub {
+    font-size: 1.1rem;
+    color: var(--color-concrete);
+    max-width: 500px;
+    line-height: 1.7;
+    margin-bottom: 2.5rem;
+  }
+
+  /* ===== Big phone number ===== */
+  .hero-phone-block {
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+
+  .hero-phone {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    transition: transform 0.15s;
+  }
+
+  .hero-phone:hover {
+    transform: scale(1.03);
+  }
+
+  .phone-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    background: var(--color-orange);
+    color: var(--color-white);
+    border-radius: 50%;
+    flex-shrink: 0;
+    box-shadow: 0 0 30px var(--color-orange-glow), 0 0 60px var(--color-orange-glow);
+    animation: pulse-glow 2.5s ease-in-out infinite;
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% { box-shadow: 0 0 20px var(--color-orange-glow), 0 0 40px rgba(255, 106, 0, 0.08); }
+    50% { box-shadow: 0 0 30px rgba(255, 106, 0, 0.3), 0 0 60px rgba(255, 106, 0, 0.12); }
+  }
+
+  .phone-digits {
+    font-family: var(--font-heading);
+    font-weight: 900;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    color: var(--color-white);
+    letter-spacing: 0.02em;
+  }
+
+  .hero-phone:hover .phone-digits {
+    color: var(--color-orange);
+  }
+
+  .phone-caption {
+    font-size: 0.85rem;
+    color: var(--color-concrete);
+    padding-left: calc(52px + 0.75rem);
+  }
+
+  /* ===== CTA buttons ===== */
+  .hero-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  @media (max-width: 768px) {
+    .hero {
+      min-height: 100svh;
+    }
+
+    .hero-content {
+      padding-top: 8rem;
+      padding-bottom: 3rem;
+    }
+
+    .phone-caption {
+      padding-left: 0;
+    }
+
+    .hero-actions {
+      flex-direction: column;
+    }
+
+    .hero-actions .btn {
+      width: 100%;
+      justify-content: center;
+      text-align: center;
+    }
+  }
+</style>

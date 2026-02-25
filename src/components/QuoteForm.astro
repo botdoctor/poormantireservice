@@ -1,0 +1,179 @@
+---
+---
+
+<section id="quote" class="section quote-section">
+  <div class="container">
+    <div class="quote-layout">
+      <div class="quote-text">
+        <p class="section-label">Free Estimate</p>
+        <h2 class="section-title">Request a Quote</h2>
+        <p class="section-subtitle">
+          Tell us what you need and we'll get back to you with a price.
+          No obligation.
+        </p>
+        <div class="quote-contact">
+          <p>Prefer to call?</p>
+          <a href="tel:+16514439918" class="quote-phone">(651) 443-9918</a>
+        </div>
+      </div>
+
+      <form
+        class="quote-form"
+        action="https://formspree.io/f/YOUR_FORM_ID"
+        method="POST"
+      >
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name <span class="req">*</span></label>
+            <input type="text" id="name" name="name" required placeholder="Your name" />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone <span class="req">*</span></label>
+            <input type="tel" id="phone" name="phone" required placeholder="(555) 123-4567" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="tire-size">Tire Size</label>
+          <input type="text" id="tire-size" name="tire_size" placeholder="e.g. 225/65R17" />
+        </div>
+
+        <div class="form-group">
+          <label for="message">What do you need?</label>
+          <textarea id="message" name="message" rows="4" placeholder="New tires, flat repair, installation — tell us what's going on"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-orange submit-btn">
+          Send Quote Request
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<style>
+  .quote-section {
+    background:
+      linear-gradient(135deg, var(--color-dark-3) 0%, var(--color-dark-2) 100%);
+    border-top: 1px solid var(--color-steel);
+    border-bottom: 1px solid var(--color-steel);
+  }
+
+  .quote-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .quote-contact {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--color-steel);
+  }
+
+  .quote-contact p {
+    font-size: 0.85rem;
+    color: var(--color-concrete);
+    margin-bottom: 0.3rem;
+  }
+
+  .quote-phone {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: var(--color-orange);
+    text-decoration: none;
+  }
+
+  .quote-phone:hover {
+    color: var(--color-orange-bright);
+  }
+
+  /* ===== Form ===== */
+  .quote-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    background: var(--color-dark);
+    border: 1px solid var(--color-steel);
+    border-radius: var(--radius);
+    padding: 2rem;
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+
+  label {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-light);
+    margin-bottom: 0.4rem;
+  }
+
+  .req {
+    color: var(--color-orange);
+  }
+
+  input,
+  textarea {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    padding: 0.75rem 1rem;
+    background: var(--color-dark-3);
+    border: 1px solid var(--color-steel);
+    border-radius: var(--radius);
+    color: var(--color-white);
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+
+  input:focus,
+  textarea:focus {
+    outline: none;
+    border-color: var(--color-orange);
+    box-shadow: 0 0 0 3px var(--color-orange-glow);
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--color-steel);
+  }
+
+  textarea {
+    resize: vertical;
+  }
+
+  .submit-btn {
+    align-self: flex-start;
+    font-size: 1rem;
+    padding: 0.9rem 2rem;
+  }
+
+  @media (max-width: 768px) {
+    .quote-layout {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+
+    .form-row {
+      grid-template-columns: 1fr;
+    }
+
+    .submit-btn {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+</style>

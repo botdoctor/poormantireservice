@@ -1,0 +1,137 @@
+---
+---
+
+<section id="contact" class="section contact-section">
+  <div class="container">
+    <p class="section-label">Get in Touch</p>
+    <h2 class="section-title">Hours & Contact</h2>
+    <p class="section-subtitle" style="margin-bottom: 2.5rem;">
+      Ready to help, 7 days a week
+    </p>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h3>Hours</h3>
+        <p class="contact-primary">Monday &ndash; Sunday</p>
+        <p class="contact-highlight">9:00 AM &ndash; 5:00 PM</p>
+      </div>
+
+      <div class="contact-card phone-card">
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.11 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <h3>Call Us</h3>
+        <a href="tel:+16514439918" class="contact-phone">(651) 443-9918</a>
+        <a href="mailto:Poormanstireservice@yahoo.com" class="contact-email">Poormanstireservice@yahoo.com</a>
+      </div>
+
+      <div class="contact-card">
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <h3>Service Area</h3>
+        <p class="contact-primary">Based in Minneapolis, MN 55401</p>
+        <p class="contact-areas">Minneapolis, Brooklyn Park, St. Paul, Wayzata, Maple Grove &amp; surrounding areas</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .contact-section {
+    background: var(--color-dark);
+    border-top: 1px solid var(--color-rubber);
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .contact-card {
+    background: var(--color-dark-3);
+    border: 1px solid var(--color-steel);
+    border-radius: var(--radius);
+    padding: 2rem;
+    transition: border-color 0.2s;
+  }
+
+  .contact-card:hover {
+    border-color: var(--color-orange);
+  }
+
+  .card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius);
+    background: var(--color-orange-glow);
+    color: var(--color-orange);
+    margin-bottom: 1.25rem;
+  }
+
+  .contact-card h3 {
+    font-size: 1rem;
+    color: var(--color-white);
+    margin-bottom: 0.75rem;
+  }
+
+  .contact-primary {
+    font-weight: 600;
+    color: var(--color-light);
+    margin-bottom: 0.25rem;
+  }
+
+  .contact-highlight {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 1.25rem;
+    color: var(--color-orange);
+    text-transform: uppercase;
+  }
+
+  .contact-phone {
+    display: block;
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 1.35rem;
+    color: var(--color-orange);
+    text-decoration: none;
+    margin-bottom: 0.5rem;
+    transition: color 0.2s;
+  }
+
+  .contact-phone:hover {
+    color: var(--color-orange-bright);
+  }
+
+  .contact-email {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--color-concrete);
+    word-break: break-all;
+    transition: color 0.2s;
+  }
+
+  .contact-email:hover {
+    color: var(--color-orange);
+  }
+
+  .contact-areas {
+    font-size: 0.9rem;
+    color: var(--color-concrete);
+    line-height: 1.5;
+  }
+
+  @media (max-width: 768px) {
+    .contact-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

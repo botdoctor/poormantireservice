@@ -1,0 +1,188 @@
+---
+const services = [
+  {
+    icon: `<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg>`,
+    title: "New & Used Tires",
+    description: "Quality new tires and affordable used tires for cars, trucks, and SUVs. We bring the selection to your location.",
+  },
+  {
+    icon: `<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>`,
+    title: "Tire Installation",
+    description: "Professional mobile mounting and installation at your location. No trip to the shop needed.",
+  },
+  {
+    icon: `<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>`,
+    title: "Tire Repair",
+    description: "Flat tire? We'll patch, plug, or repair it on-site so you get back on the road fast.",
+  },
+  {
+    icon: `<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>`,
+    title: "Tire Balancing",
+    description: "Proper balancing for a smooth, vibration-free ride and even wear. Done on-site with pro equipment.",
+  },
+];
+---
+
+<section id="services" class="section services-section">
+  <div class="container">
+    <div class="services-header">
+      <p class="section-label">What We Do</p>
+      <h2 class="section-title">Full Mobile Tire Service</h2>
+      <p class="section-subtitle">
+        Don't waste time in tire shop waiting rooms. We come to your home,
+        office, or roadside location.
+      </p>
+    </div>
+
+    <div class="services-grid">
+      {services.map((service, i) => (
+        <div class="service-card" style={`--delay: ${i * 0.05}s`}>
+          <div class="service-icon" set:html={service.icon} />
+          <h3 class="service-name">{service.title}</h3>
+          <p class="service-desc">{service.description}</p>
+        </div>
+      ))}
+    </div>
+
+    <div class="services-callout">
+      <div class="callout-inner">
+        <div class="callout-text">
+          <strong>Emergency service or by appointment</strong>
+          <span>We're here when you need us — 7 days a week</span>
+        </div>
+        <a href="tel:+16514439918" class="btn btn-orange">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.11 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call (651) 443-9918
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .services-section {
+    background: var(--color-dark-2);
+    border-top: 1px solid var(--color-rubber);
+  }
+
+  .services-header {
+    margin-bottom: 3rem;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .service-card {
+    background: var(--color-dark-3);
+    border: 1px solid var(--color-steel);
+    border-radius: var(--radius);
+    padding: 2rem 1.5rem;
+    transition: border-color 0.25s, box-shadow 0.25s;
+    position: relative;
+  }
+
+  .service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--color-orange);
+    border-radius: var(--radius) var(--radius) 0 0;
+    opacity: 0;
+    transition: opacity 0.25s;
+  }
+
+  .service-card:hover {
+    border-color: var(--color-orange);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  }
+
+  .service-card:hover::before {
+    opacity: 1;
+  }
+
+  .service-icon {
+    color: var(--color-orange);
+    margin-bottom: 1.25rem;
+  }
+
+  .service-name {
+    font-size: 1.1rem;
+    color: var(--color-white);
+    margin-bottom: 0.75rem;
+  }
+
+  .service-desc {
+    font-size: 0.9rem;
+    color: var(--color-concrete);
+    line-height: 1.6;
+    text-transform: none;
+    font-family: var(--font-body);
+    font-weight: 400;
+    letter-spacing: 0;
+  }
+
+  /* ===== Callout banner ===== */
+  .services-callout {
+    background: var(--color-rubber);
+    border: 1px solid var(--color-steel);
+    border-radius: var(--radius);
+    padding: 1.5rem 2rem;
+  }
+
+  .callout-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .callout-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .callout-text strong {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--color-white);
+  }
+
+  .callout-text span {
+    font-size: 0.9rem;
+    color: var(--color-concrete);
+  }
+
+  @media (max-width: 1024px) {
+    .services-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 768px) {
+    .services-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .callout-inner {
+      flex-direction: column;
+      text-align: center;
+      align-items: stretch;
+    }
+
+    .callout-inner .btn {
+      justify-content: center;
+    }
+  }
+</style>
